@@ -190,3 +190,11 @@ npm run build
 - In-memory rate limiting resets on server restart (for multi-instance production, move to Redis/Upstash).
 - Local demo mode uses a single shared SQLite profile until Supabase Auth is configured.
 - Future enhancements: custom reminder notifications, richer streak milestones, exportable weekly reports, calendar sync, and hands-free guided voice workout sessions.
+
+---
+
+## Contributors
+
+- **Abishiek** ([@abishiek30](https://github.com/abishiek30))
+- **Sameer**
+- **Arvind**
