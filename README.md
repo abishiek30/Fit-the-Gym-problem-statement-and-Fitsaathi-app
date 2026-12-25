@@ -196,5 +196,5 @@ npm run build
 ## Contributors
 
 - **Abishiek** ([@abishiek30](https://github.com/abishiek30))
-- **Sameer**
+- **Sameer** ([@Sameer336s](https://github.com/Sameer336s))
 - **Arvind**
