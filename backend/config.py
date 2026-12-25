@@ -76,7 +76,12 @@ def load_config() -> Config:
         supabase_url=os.getenv("SUPABASE_URL", "").rstrip("/"),
         supabase_anon_key=os.getenv("SUPABASE_ANON_KEY", "").strip(),
         supabase_service_role_key=os.getenv("SUPABASE_SERVICE_ROLE_KEY", "").strip(),
-        sqlite_db_path=_resolve_db_path(os.getenv("SQLITE_DB_PATH", "data/fitsaathi.db")),
+        sqlite_db_path=_resolve_db_path(
+            os.getenv(
+                "SQLITE_DB_PATH",
+                "/tmp/fitsaathi.db" if os.getenv("VERCEL") else "data/fitsaathi.db",
+            )
+        ),
         max_audio_bytes=int(float(os.getenv("MAX_AUDIO_MB", "10")) * 1024 * 1024),
         rate_limit_per_minute=int(os.getenv("RATE_LIMIT_PER_MINUTE", "60")),
         ai_rate_limit_per_minute=int(os.getenv("AI_RATE_LIMIT_PER_MINUTE", "20")),
